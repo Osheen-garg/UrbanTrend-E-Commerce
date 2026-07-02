@@ -6,9 +6,9 @@
 
 // const createAdmin = async () => {
 //   try {
-//     await mongoose.connect("mongodb+srv://osheengarg40_db_user:root1234@learnone.kwf74dd.mongodb.net/Ekart");
+//     await mongoose.connect(process.env.MONGO_URI);
 
-//     const hashedPassword = await bcrypt.hash("admin123", 10);
+//     const hashedPassword = await bcrypt.hash("admin123password", 10);
 
 //     await userModel.create({
 //       name: "Admin",
