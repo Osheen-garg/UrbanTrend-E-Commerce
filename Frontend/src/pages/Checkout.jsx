@@ -25,11 +25,10 @@ function Checkout() {
 
     const addressList = res.data.addresses;
 
-    if (addressList.length === 0) {
-      toast.info("Please add a delivery address first.");
-      navigate("/address");
-      return;
-    }
+   if (addressList.length === 0) {
+  setAddresses([]);
+  return;
+}
 
     setAddresses(addressList);
     setSelectedAddress(addressList[0]._id);
@@ -179,13 +178,35 @@ console.log(options);
 
           <div className="lg:col-span-2">
 
-            <h2 className="text-2xl font-semibold mb-5">
-              Select Address
-            </h2>
+            <div className="flex justify-between items-center mb-5">
+  <h2 className="text-2xl font-semibold">
+    Select Address
+  </h2>
 
+  <Link
+    to="/address"
+    className="bg-black text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition"
+  >
+    + Add Address
+  </Link>
+</div>
             <div className="space-y-5">
 
-              {addresses.map((address) => (
+              {addresses.length === 0 ? (
+    <div className="bg-white rounded-xl shadow p-8 text-center">
+      <p className="text-gray-600 text-lg">
+        No delivery address found.
+      </p>
+
+      <Link
+        to="/address"
+        className="inline-block mt-5 bg-black text-white px-6 py-3 rounded-lg hover:bg-gray-800"
+      >
+        Add Address
+      </Link>
+    </div>
+  ) : 
+              (addresses.map((address) => (
 
                 <label
                   key={address._id}
@@ -224,7 +245,7 @@ console.log(options);
 
                 </label>
 
-              ))}
+              )))}
 
             </div>
 
