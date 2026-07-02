@@ -29,8 +29,17 @@ A full-stack e-commerce web application built using the MERN stack. It provides 
 - View Recent Orders
 - Store Statistics (Products, Orders, Users, Revenue)
 
----
 
+## Responsive Design
+
+The application is fully responsive and optimized for:
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile Devices
+---
+Responsive layouts are built using Tailwind CSS to provide a consistent user experience across different screen sizes.
 ## Tech Stack
 
 ### Frontend
