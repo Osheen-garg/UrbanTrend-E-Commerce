@@ -138,6 +138,47 @@ Admin accounts are intentionally not created through a public registration page.
 
 This follows a common security practice where only the application owner or system administrator can create the initial admin account. After that, administrators log in through the dedicated admin login page.
 
+## Screenshots
+
+### Home Page
+
+![Home](screenshot/home.png)
+
+### Products Page
+
+![Products](screenshot/products.png)
+
+### Product Details
+
+![Product Details](screenshot/productdetails.png)
+
+### Shopping Cart
+
+![Cart](screenshot/cart.png)
+
+### payment
+
+![Checkout](screenshot/payment.png)
+
+### My Orders
+
+![Orders](screenshot/myorders.png)
+
+### Admin Login
+
+![Admin Login](screenshot/admin-login.png)
+
+### Admin Dashboard
+
+![Dashboard](screenshot/admin-dashboard.png)
+
+### Admin Products
+
+![Products](screenshot/admin-products.png)
+
+### Admin Orders
+
+![Orders](screenshot/admin-orders.png)
 
 ## Future Improvements
 
